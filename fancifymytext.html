@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fancify My Text</title>
+</head>
+
+<body>
+  <h1>Fancify My Text</h1>
+
+  <!-- Text area box -->
+  <fieldset>
+    <legend>Text</legend>
+    <textarea id="textInput" rows="4" cols="30"></textarea>
+  </fieldset>
+
+  <!-- Fancy controls -->
+  <fieldset>
+    <legend>Fancify</legend>
+
+    <!-- Bigger! button -->
+    <button id="biggerButton" onclick="makeBigger()">Bigger!</button>
+    <br><br>
+
+    <!-- Radio buttons -->
+    <input type="radio" id="fancy" name="style" onchange="fancyText()"> FancyShmancy
+    <input type="radio" id="boring" name="style" onchange="boringText()"> BoringBetty
+    <br><br>
+
+    <!-- Moo button -->
+    <button id="mooButton" onclick="mooText()">Moo</button>
+  </fieldset>
+
+  <!-- Link to JavaScript -->
+  <script src="fancifymytext.js"></script>
+</body>
+</html>
